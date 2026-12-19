@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "tool_version": "1.0.0",
+  "source": "three_groups.csv",
+  "settings": {
+    "group_column": "group",
+    "value_column": "value",
+    "t_method": "welch",
+    "confidence": 0.95,
+    "bins": 5,
+    "encoding": "utf-8-sig"
+  },
+  "cleaning": {
+    "counts": {
+      "rows_seen": 6,
+      "valid": 6,
+      "discarded": 0
+    },
+    "issues": []
+  },
+  "descriptive": [
+    {
+      "group": "A",
+      "n": 2,
+      "mean": 2.0,
+      "sd": 1.4142135623730951,
+      "se": 1.0,
+      "median": 2.0,
+      "q1": 1.5,
+      "q3": 2.5,
+      "min": 1.0,
+      "max": 3.0,
+      "ci95_low": -10.706204736175096,
+      "ci95_high": 14.706204736175096
+    },
+    {
+      "group": "B",
+      "n": 2,
+      "mean": 4.0,
+      "sd": 1.4142135623730951,
+      "se": 1.0,
+      "median": 4.0,
+      "q1": 3.5,
+      "q3": 4.5,
+      "min": 3.0,
+      "max": 5.0,
+      "ci95_low": -8.706204736175096,
+      "ci95_high": 16.706204736175096
+    },
+    {
+      "group": "C",
+      "n": 2,
+      "mean": 6.0,
+      "sd": 1.4142135623730951,
+      "se": 1.0,
+      "median": 6.0,
+      "q1": 5.5,
+      "q3": 6.5,
+      "min": 5.0,
+      "max": 7.0,
+      "ci95_low": -6.706204736175096,
+      "ci95_high": 18.706204736175096
+    }
+  ],
+  "t_test": {
+    "group1": "A",
+    "group2": "C",
+    "method": "welch",
+    "n1": 2,
+    "n2": 2,
+    "mean1": 2.0,
+    "mean2": 6.0,
+    "difference": -4.0,
+    "status": "ok",
+    "t": -2.82842712474619,
+    "df": 2.0,
+    "p": 0.10557280900008398,
+    "se": 1.4142135623730951,
+    "ci95_low": -10.084869844593399,
+    "ci95_high": 2.084869844593398,
+    "cohen_d": -2.82842712474619,
+    "hedges_g": -1.59576912160573,
+    "pooled_sd": 1.4142135623730951
+  },
+  "anova": {
+    "k": 3,
+    "n": 6,
+    "grand_mean": 4.0,
+    "ss_between": 16.0,
+    "ss_within": 6.0,
+    "ss_total": 22.0,
+    "df_between": 2,
+    "df_within": 3,
+    "df_total": 5,
+    "ms_between": 8.0,
+    "ms_within": 2.0,
+    "status": "ok",
+    "f": 4.0,
+    "p": 0.142427173054662,
+    "eta_squared": 0.7272727272727273,
+    "partial_eta_squared": 0.7272727272727273,
+    "omega_squared": 0.5
+  }
+}

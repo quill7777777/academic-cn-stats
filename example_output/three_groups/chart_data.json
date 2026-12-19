@@ -1,0 +1,177 @@
+{
+  "means_ci95": [
+    {
+      "group": "A",
+      "n": 2,
+      "mean": 2.0,
+      "ci95_low": -10.706204736175096,
+      "ci95_high": 14.706204736175096
+    },
+    {
+      "group": "B",
+      "n": 2,
+      "mean": 4.0,
+      "ci95_low": -8.706204736175096,
+      "ci95_high": 16.706204736175096
+    },
+    {
+      "group": "C",
+      "n": 2,
+      "mean": 6.0,
+      "ci95_low": -6.706204736175096,
+      "ci95_high": 18.706204736175096
+    }
+  ],
+  "boxplot_five_number": [
+    {
+      "group": "A",
+      "n": 2,
+      "min": 1.0,
+      "q1": 1.5,
+      "median": 2.0,
+      "q3": 2.5,
+      "max": 3.0
+    },
+    {
+      "group": "B",
+      "n": 2,
+      "min": 3.0,
+      "q1": 3.5,
+      "median": 4.0,
+      "q3": 4.5,
+      "max": 5.0
+    },
+    {
+      "group": "C",
+      "n": 2,
+      "min": 5.0,
+      "q1": 5.5,
+      "median": 6.0,
+      "q3": 6.5,
+      "max": 7.0
+    }
+  ],
+  "histogram": [
+    {
+      "group": "A",
+      "bin": 1,
+      "left": 1.0,
+      "right": 2.2,
+      "right_inclusive": false,
+      "count": 1
+    },
+    {
+      "group": "A",
+      "bin": 2,
+      "left": 2.2,
+      "right": 3.4000000000000004,
+      "right_inclusive": false,
+      "count": 1
+    },
+    {
+      "group": "A",
+      "bin": 3,
+      "left": 3.4000000000000004,
+      "right": 4.6000000000000005,
+      "right_inclusive": false,
+      "count": 0
+    },
+    {
+      "group": "A",
+      "bin": 4,
+      "left": 4.6000000000000005,
+      "right": 5.800000000000001,
+      "right_inclusive": false,
+      "count": 0
+    },
+    {
+      "group": "A",
+      "bin": 5,
+      "left": 5.800000000000001,
+      "right": 7.0,
+      "right_inclusive": true,
+      "count": 0
+    },
+    {
+      "group": "B",
+      "bin": 1,
+      "left": 1.0,
+      "right": 2.2,
+      "right_inclusive": false,
+      "count": 0
+    },
+    {
+      "group": "B",
+      "bin": 2,
+      "left": 2.2,
+      "right": 3.4000000000000004,
+      "right_inclusive": false,
+      "count": 1
+    },
+    {
+      "group": "B",
+      "bin": 3,
+      "left": 3.4000000000000004,
+      "right": 4.6000000000000005,
+      "right_inclusive": false,
+      "count": 0
+    },
+    {
+      "group": "B",
+      "bin": 4,
+      "left": 4.6000000000000005,
+      "right": 5.800000000000001,
+      "right_inclusive": false,
+      "count": 1
+    },
+    {
+      "group": "B",
+      "bin": 5,
+      "left": 5.800000000000001,
+      "right": 7.0,
+      "right_inclusive": true,
+      "count": 0
+    },
+    {
+      "group": "C",
+      "bin": 1,
+      "left": 1.0,
+      "right": 2.2,
+      "right_inclusive": false,
+      "count": 0
+    },
+    {
+      "group": "C",
+      "bin": 2,
+      "left": 2.2,
+      "right": 3.4000000000000004,
+      "right_inclusive": false,
+      "count": 0
+    },
+    {
+      "group": "C",
+      "bin": 3,
+      "left": 3.4000000000000004,
+      "right": 4.6000000000000005,
+      "right_inclusive": false,
+      "count": 0
+    },
+    {
+      "group": "C",
+      "bin": 4,
+      "left": 4.6000000000000005,
+      "right": 5.800000000000001,
+      "right_inclusive": false,
+      "count": 1
+    },
+    {
+      "group": "C",
+      "bin": 5,
+      "left": 5.800000000000001,
+      "right": 7.0,
+      "right_inclusive": true,
+      "count": 1
+    }
+  ],
+  "histogram_notes": "共同分箱；左闭右开，最后一箱右闭。常数数据使用一个零宽箱。五数概括的须为极值，不是 Tukey 1.5 IQR 须。"
+}

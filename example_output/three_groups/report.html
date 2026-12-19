@@ -1,0 +1,43 @@
+<!doctype html><html lang='zh-CN'><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>实验数据统计报告</title><style>
+body{font-family:system-ui,sans-serif;max-width:1000px;margin:2rem auto;padding:0 1rem;color:#222;line-height:1.65}
+h1{font-size:1.8rem}h2{font-size:1.2rem;margin-top:2rem} .scroll{overflow:auto}
+table{border-collapse:collapse;width:100%;border-top:2px solid;border-bottom:2px solid;font-variant-numeric:tabular-nums}
+thead{border-bottom:1px solid}th,td{padding:.5rem .65rem;text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}li{margin:.4rem 0}@media print{.scroll{overflow:visible}}
+</style><body><h1>实验数据统计报告</h1><p>数据：three_groups.csv</p>
+<h2>各组描述统计（均值、离散程度与置信区间）</h2><div class='scroll'><table><thead><tr><th scope='col'>组别</th><th scope='col'>n</th><th scope='col'>均值</th><th scope='col'>SD</th><th scope='col'>SE</th><th scope='col'>95% CI</th></tr></thead><tbody>
+<tr><td>A</td><td>2</td><td>2.000</td><td>1.414</td><td>1.000</td><td>[-10.706, 14.706]</td></tr>
+<tr><td>B</td><td>2</td><td>4.000</td><td>1.414</td><td>1.000</td><td>[-8.706, 16.706]</td></tr>
+<tr><td>C</td><td>2</td><td>6.000</td><td>1.414</td><td>1.000</td><td>[-6.706, 18.706]</td></tr>
+</tbody></table></div>
+<h2>各组分布五数概括</h2><div class='scroll'><table><thead><tr><th scope='col'>组别</th><th scope='col'>最小值</th><th scope='col'>Q1</th><th scope='col'>中位数</th><th scope='col'>Q3</th><th scope='col'>最大值</th></tr></thead><tbody>
+<tr><td>A</td><td>1.000</td><td>1.500</td><td>2.000</td><td>2.500</td><td>3.000</td></tr>
+<tr><td>B</td><td>3.000</td><td>3.500</td><td>4.000</td><td>4.500</td><td>5.000</td></tr>
+<tr><td>C</td><td>5.000</td><td>5.500</td><td>6.000</td><td>6.500</td><td>7.000</td></tr>
+</tbody></table></div>
+<h2>独立样本 t 检验（双侧）</h2><div class='scroll'><table><thead><tr><th scope='col'>方法</th><th scope='col'>均值差</th><th scope='col'>t</th><th scope='col'>df</th><th scope='col'>p</th><th scope='col'>Cohen&#x27;s d</th><th scope='col'>Hedges&#x27; g</th></tr></thead><tbody>
+<tr><td>welch</td><td>-4.000</td><td>-2.828</td><td>2.000</td><td>0.106</td><td>-2.828</td><td>-1.596</td></tr>
+</tbody></table></div>
+<h2>两组均值差的估计</h2><div class='scroll'><table><thead><tr><th scope='col'>比较（前组减后组）</th><th scope='col'>SE</th><th scope='col'>95% CI</th></tr></thead><tbody>
+<tr><td>A − C</td><td>1.414</td><td>[-10.085, 2.085]</td></tr>
+</tbody></table></div>
+<h2>单因素方差分析</h2><div class='scroll'><table><thead><tr><th scope='col'>变异来源</th><th scope='col'>SS</th><th scope='col'>df</th><th scope='col'>MS</th><th scope='col'>F</th><th scope='col'>p</th></tr></thead><tbody>
+<tr><td>组间</td><td>16.000</td><td>2</td><td>8.000</td><td>4.000</td><td>0.142</td></tr>
+<tr><td>组内</td><td>6.000</td><td>3</td><td>2.000</td><td>—</td><td>—</td></tr>
+<tr><td>总计</td><td>22.000</td><td>5</td><td>—</td><td>—</td><td>—</td></tr>
+</tbody></table></div>
+<h2>方差分析效应量</h2><div class='scroll'><table><thead><tr><th scope='col'>指标</th><th scope='col'>估计值</th></tr></thead><tbody>
+<tr><td>eta-squared</td><td>0.727</td></tr>
+<tr><td>partial eta-squared</td><td>0.727</td></tr>
+<tr><td>omega-squared（未截断）</td><td>0.500</td></tr>
+</tbody></table></div>
+<h2>统计口径与数据质量</h2><ul>
+<li>读取表头后记录 6 条；保留 6 条；排除 0 条（空行也计入排除数）。</li>
+<li>数值缺失、无法解析或非有限值按观测整行排除；未插补。分组按首次出现顺序。</li>
+<li>SD 为样本标准差，SE 为均值标准误，95% CI 使用组内 t 分布；n=1 时 SD、SE、CI 不可估计。四分位数按 Type 7 线性插值。</li>
+<li>p 为双侧 t 检验或 F 检验右尾概率。小于 0.001 的 p 在表中记为 &lt;0.001；JSON 保留浮点值。0 可能表示浮点下溢，不表示概率数学上为零。</li>
+<li>Cohen&#x27;s d、Hedges&#x27; g 为有符号标准化均值差（使用合并标准差，Welch 下也如此）；正值表示前组较高。eta-squared 表示样本总平方和中可归因于组间的比例；单因素模型中 partial eta-squared 与之相同，omega-squared 为偏差校正估计，可能为负。</li>
+<li>未实施正态性、方差齐性、独立性检验；不包含多重比较校正或事后检验。经典 ANOVA 和 Student t 假设等方差。效应量不要脱离领域背景解释。</li>
+</ul></body></html>

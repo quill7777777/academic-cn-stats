@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "tool_version": "1.0.0",
+  "source": "two_groups.csv",
+  "settings": {
+    "group_column": "组别",
+    "value_column": "测量值",
+    "t_method": "student",
+    "confidence": 0.95,
+    "bins": 10,
+    "encoding": "utf-8-sig"
+  },
+  "cleaning": {
+    "counts": {
+      "rows_seen": 15,
+      "valid": 10,
+      "blank": 1,
+      "missing_value": 1,
+      "non_numeric": 1,
+      "missing_group": 1,
+      "nonfinite": 1,
+      "discarded": 5
+    },
+    "issues": [
+      {
+        "line": 12,
+        "kind": "blank",
+        "message": "空行"
+      },
+      {
+        "line": 13,
+        "kind": "missing_value",
+        "message": "数值缺失"
+      },
+      {
+        "line": 14,
+        "kind": "non_numeric",
+        "message": "无法解析为数值"
+      },
+      {
+        "line": 15,
+        "kind": "missing_group",
+        "message": "分组缺失"
+      },
+      {
+        "line": 16,
+        "kind": "nonfinite",
+        "message": "数值非有限（inf/溢出）"
+      }
+    ]
+  },
+  "descriptive": [
+    {
+      "group": "对照组",
+      "n": 5,
+      "mean": 3.0,
+      "sd": 1.5811388300841898,
+      "se": 0.7071067811865476,
+      "median": 3.0,
+      "q1": 2.0,
+      "q3": 4.0,
+      "min": 1.0,
+      "max": 5.0,
+      "ci95_low": 1.0367568385224322,
+      "ci95_high": 4.963243161477568
+    },
+    {
+      "group": "实验组",
+      "n": 5,
+      "mean": 6.0,
+      "sd": 3.1622776601683795,
+      "se": 1.4142135623730951,
+      "median": 6.0,
+      "q1": 4.0,
+      "q3": 8.0,
+      "min": 2.0,
+      "max": 10.0,
+      "ci95_low": 2.0735136770448643,
+      "ci95_high": 9.926486322955135
+    }
+  ],
+  "t_test": {
+    "group1": "对照组",
+    "group2": "实验组",
+    "method": "student",
+    "n1": 5,
+    "n2": 5,
+    "mean1": 3.0,
+    "mean2": 6.0,
+    "difference": -3.0,
+    "status": "ok",
+    "t": -1.8973665961010275,
+    "df": 8.0,
+    "p": 0.09434977284243765,
+    "se": 1.5811388300841898,
+    "ci95_low": -6.64611268050635,
+    "ci95_high": 0.64611268050635,
+    "cohen_d": -1.2,
+    "hedges_g": -1.0832440004116928,
+    "pooled_sd": 2.5
+  },
+  "anova": {
+    "k": 2,
+    "n": 10,
+    "grand_mean": 4.5,
+    "ss_between": 22.5,
+    "ss_within": 50.0,
+    "ss_total": 72.5,
+    "df_between": 1,
+    "df_within": 8,
+    "df_total": 9,
+    "ms_between": 22.5,
+    "ms_within": 6.25,
+    "status": "ok",
+    "f": 3.6,
+    "p": 0.09434977284243765,
+    "eta_squared": 0.3103448275862069,
+    "partial_eta_squared": 0.3103448275862069,
+    "omega_squared": 0.20634920634920634
+  }
+}

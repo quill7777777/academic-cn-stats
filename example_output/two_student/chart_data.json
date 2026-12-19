@@ -1,0 +1,201 @@
+{
+  "means_ci95": [
+    {
+      "group": "对照组",
+      "n": 5,
+      "mean": 3.0,
+      "ci95_low": 1.0367568385224322,
+      "ci95_high": 4.963243161477568
+    },
+    {
+      "group": "实验组",
+      "n": 5,
+      "mean": 6.0,
+      "ci95_low": 2.0735136770448643,
+      "ci95_high": 9.926486322955135
+    }
+  ],
+  "boxplot_five_number": [
+    {
+      "group": "对照组",
+      "n": 5,
+      "min": 1.0,
+      "q1": 2.0,
+      "median": 3.0,
+      "q3": 4.0,
+      "max": 5.0
+    },
+    {
+      "group": "实验组",
+      "n": 5,
+      "min": 2.0,
+      "q1": 4.0,
+      "median": 6.0,
+      "q3": 8.0,
+      "max": 10.0
+    }
+  ],
+  "histogram": [
+    {
+      "group": "对照组",
+      "bin": 1,
+      "left": 1.0,
+      "right": 1.9,
+      "right_inclusive": false,
+      "count": 1
+    },
+    {
+      "group": "对照组",
+      "bin": 2,
+      "left": 1.9,
+      "right": 2.8,
+      "right_inclusive": false,
+      "count": 1
+    },
+    {
+      "group": "对照组",
+      "bin": 3,
+      "left": 2.8,
+      "right": 3.7,
+      "right_inclusive": false,
+      "count": 1
+    },
+    {
+      "group": "对照组",
+      "bin": 4,
+      "left": 3.7,
+      "right": 4.6,
+      "right_inclusive": false,
+      "count": 1
+    },
+    {
+      "group": "对照组",
+      "bin": 5,
+      "left": 4.6,
+      "right": 5.5,
+      "right_inclusive": false,
+      "count": 1
+    },
+    {
+      "group": "对照组",
+      "bin": 6,
+      "left": 5.5,
+      "right": 6.4,
+      "right_inclusive": false,
+      "count": 0
+    },
+    {
+      "group": "对照组",
+      "bin": 7,
+      "left": 6.4,
+      "right": 7.3,
+      "right_inclusive": false,
+      "count": 0
+    },
+    {
+      "group": "对照组",
+      "bin": 8,
+      "left": 7.3,
+      "right": 8.2,
+      "right_inclusive": false,
+      "count": 0
+    },
+    {
+      "group": "对照组",
+      "bin": 9,
+      "left": 8.2,
+      "right": 9.1,
+      "right_inclusive": false,
+      "count": 0
+    },
+    {
+      "group": "对照组",
+      "bin": 10,
+      "left": 9.1,
+      "right": 10.0,
+      "right_inclusive": true,
+      "count": 0
+    },
+    {
+      "group": "实验组",
+      "bin": 1,
+      "left": 1.0,
+      "right": 1.9,
+      "right_inclusive": false,
+      "count": 0
+    },
+    {
+      "group": "实验组",
+      "bin": 2,
+      "left": 1.9,
+      "right": 2.8,
+      "right_inclusive": false,
+      "count": 1
+    },
+    {
+      "group": "实验组",
+      "bin": 3,
+      "left": 2.8,
+      "right": 3.7,
+      "right_inclusive": false,
+      "count": 0
+    },
+    {
+      "group": "实验组",
+      "bin": 4,
+      "left": 3.7,
+      "right": 4.6,
+      "right_inclusive": false,
+      "count": 1
+    },
+    {
+      "group": "实验组",
+      "bin": 5,
+      "left": 4.6,
+      "right": 5.5,
+      "right_inclusive": false,
+      "count": 0
+    },
+    {
+      "group": "实验组",
+      "bin": 6,
+      "left": 5.5,
+      "right": 6.4,
+      "right_inclusive": false,
+      "count": 1
+    },
+    {
+      "group": "实验组",
+      "bin": 7,
+      "left": 6.4,
+      "right": 7.3,
+      "right_inclusive": false,
+      "count": 0
+    },
+    {
+      "group": "实验组",
+      "bin": 8,
+      "left": 7.3,
+      "right": 8.2,
+      "right_inclusive": false,
+      "count": 1
+    },
+    {
+      "group": "实验组",
+      "bin": 9,
+      "left": 8.2,
+      "right": 9.1,
+      "right_inclusive": false,
+      "count": 0
+    },
+    {
+      "group": "实验组",
+      "bin": 10,
+      "left": 9.1,
+      "right": 10.0,
+      "right_inclusive": true,
+      "count": 1
+    }
+  ],
+  "histogram_notes": "共同分箱；左闭右开，最后一箱右闭。常数数据使用一个零宽箱。五数概括的须为极值，不是 Tukey 1.5 IQR 须。"
+}
